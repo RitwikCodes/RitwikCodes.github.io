@@ -1,23 +1,22 @@
-# Ritwik's Corner of the Web
+> *"Code is where curiosity stops guessing and starts building."*
 
-A simple portfolio-style landing page for showcasing websites and projects.
+Welcome to my little corner of the internet—where ideas turn into pages, buttons do things, and things slowly take shape.
 
-## Overview
+👉 **[Step into the live site](https://ritwikcodes.github.io)**
 
-This project is a personal portfolio homepage that highlights featured work and links to project demos.
+## What's Cooking
+- **The Front Door (`index.html`):** The main landing page and home base for what I'm building.
+- **Look & Feel (`styles.css`):** Custom layout, spacing, and visual personality.
+- **Life & Motion (`script.js`):** Interactive behavior and client-side polish.
+- **Small Details (`favicon.svg` & `portrait.jpg`):** A custom icon in the tab and a real face behind the screen.
 
-## Features
-
-- Clean, modern landing page
-- Highlighted project card
-- Responsive layout
-- Lightweight static website
-- Easy deployment on GitHub Pages
-
-## Project Structure
+## Under the Hood
 
 ```text
 /
 ├── index.html
-├── style.css
+├── styles.css
+├── script.js
+├── favicon.svg
+├── portrait.jpg
 └── README.md
